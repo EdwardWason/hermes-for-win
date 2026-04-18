@@ -41,7 +41,7 @@ cd .trae\skills\hermes-for-win\scripts
 ### 3. Access the WebUI
 
 Open your browser and go to:
-http://localhost:8788
+http://localhost:8787
 
 ## Script Reference
 
@@ -161,11 +161,11 @@ wsl -u root -e bash -c 'tail -50 /root/hermes_logs/hermes_agent.log'
 wsl -u root -e bash -c 'tail -50 /root/hermes_logs/hermes_webui.log'
 ```
 
-### Problem: Port 8788 is already in use
+### Problem: Port 8787 is already in use
 
 Find and stop the process using the port:
 ```powershell
-netstat -ano | findstr :8788
+netstat -ano | findstr :8787
 taskkill /PID <process-id> /F
 ```
 

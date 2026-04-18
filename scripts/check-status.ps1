@@ -57,7 +57,7 @@ Write-Host ""
 Write-Host "========================================" -ForegroundColor Cyan
 Write-Host "  WebUI Access" -ForegroundColor Cyan
 Write-Host "========================================" -ForegroundColor Cyan
-Write-Host "  Local: http://localhost:8788" -ForegroundColor White
+Write-Host "  Local: http://localhost:8787" -ForegroundColor White
 Write-Host ""
 Write-Host "To view logs:" -ForegroundColor Yellow
 Write-Host "  wsl -u root -e bash -c 'tail -f /root/hermes_logs/hermes_agent.log'" -ForegroundColor Gray

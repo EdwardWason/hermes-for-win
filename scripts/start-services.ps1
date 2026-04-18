@@ -14,7 +14,7 @@ try {
     Write-Host "Services started successfully!" -ForegroundColor Green
     Write-Host ""
     Write-Host "Access WebUI at:" -ForegroundColor Cyan
-    Write-Host "  http://localhost:8788" -ForegroundColor White
+    Write-Host "  http://localhost:8787" -ForegroundColor White
 } catch {
     Write-Host "ERROR: Failed to start services!" -ForegroundColor Red
     Write-Host $_.Exception.Message -ForegroundColor Red

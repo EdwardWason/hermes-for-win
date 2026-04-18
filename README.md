@@ -14,6 +14,11 @@ hermes is a powerful AI Agent, but installing and configuring it on Windows is v
 
 **hermes-for-win** is designed to solve this problem: it provides one-click installation, automatic configuration, background operation, auto-start on boot, auto-update and other complete features, allowing Windows users to easily use hermes!
 
+> ⚠️ **Important Notes**:
+> - This is a **third-party installer**, not an official release from the hermes-webui team
+> - **WSL2 is required** - this installer uses WSL2 under the hood for the Hermes Agent
+> - Report issues to [this repository](https://github.com/EdwardWason/hermes-for-win/issues), not the official hermes-webui repo
+
 - 🚀 **One-click Install** - Automatically download, configure and start hermes Agent and WebUI
 - 🔧 **Auto-start on Boot** - Automatically start services when Windows logs in
 - 💻 **Background Operation** - Silently runs without a window, not disturbing daily use
@@ -60,7 +65,7 @@ cd scripts
 .\install-hermes.ps1
 
 # 4. Access WebUI
-# Open in browser: http://localhost:8788
+# Open in browser: http://localhost:8787
 ```
 
 ### Daily Management
@@ -121,7 +126,7 @@ You should see output similar to:
    - Run: `.\install-hermes.ps1`
 
 3. **Access WebUI**:
-   - Open browser and visit: http://localhost:8788
+   - Open browser and visit: http://localhost:8787
 
 ---
 
@@ -204,11 +209,11 @@ wsl -u root -e bash -c 'tail -50 /root/hermes_logs/hermes_agent.log'
 wsl -u root -e bash -c 'tail -50 /root/hermes_logs/hermes_webui.log'
 ```
 
-### Problem: Port 8788 is in use
+### Problem: Port 8787 is in use
 
 ```powershell
 # Find the process using the port
-netstat -ano | findstr :8788
+netstat -ano | findstr :8787
 
 # End the process
 taskkill /PID <process-id> /F

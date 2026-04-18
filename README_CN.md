@@ -14,6 +14,11 @@ hermes 是一个强大的 AI Agent，但在 Windows 上安装配置非常复杂�
 
 **hermes-for-win** 就是为了解决这个问题：它提供一键安装、自动配置、后台运行、开机自启、自动更新等完整功能，让 Windows 用户也能轻松使用 hermes！
 
+> ⚠️ **重要说明**:
+> - 这是一个**第三方安装包**，不是 hermes-webui 团队的官方发布
+> - **需要 WSL2** - 本安装包在底层使用 WSL2 来运行 Hermes Agent
+> - 问题请反馈到[本仓库](https://github.com/EdwardWason/hermes-for-win/issues)，而不是官方 hermes-webui 仓库
+
 - 🚀 **一键安装** - 自动下载、配置并启动 hermes Agent 和 WebUI
 - 🔧 **开机自启** - Windows 登录时自动启动服务
 - 💻 **后台运行** - 无窗口静默运行，不打扰日常使用
@@ -60,7 +65,7 @@ cd scripts
 .\install-hermes.ps1
 
 # 4. 访问 WebUI
-# 浏览器打开: http://localhost:8788
+# 浏览器打开: http://localhost:8787
 ```
 
 ### 日常管理
@@ -121,7 +126,7 @@ wsl -l -v
    - 运行：`.\install-hermes.ps1`
 
 3. **访问 WebUI**：
-   - 打开浏览器访问：http://localhost:8788
+   - 打开浏览器访问：http://localhost:8787
 
 ---
 
@@ -204,11 +209,11 @@ wsl -u root -e bash -c 'tail -50 /root/hermes_logs/hermes_agent.log'
 wsl -u root -e bash -c 'tail -50 /root/hermes_logs/hermes_webui.log'
 ```
 
-### 问题：端口 8788 被占用
+### 问题：端口 8787 被占用
 
 ```powershell
 # 查找占用端口的进程
-netstat -ano | findstr :8788
+netstat -ano | findstr :8787
 
 # 结束进程
 taskkill /PID <process-id> /F

@@ -145,5 +145,5 @@ Write-Host "Backup location:" -ForegroundColor Yellow
 Write-Host "  $backupDir" -ForegroundColor Gray
 Write-Host ""
 Write-Host "Access WebUI:" -ForegroundColor Cyan
-Write-Host "  http://localhost:8788" -ForegroundColor White
+Write-Host "  http://localhost:8787" -ForegroundColor White
 Write-Host ""

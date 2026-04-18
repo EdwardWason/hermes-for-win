@@ -119,7 +119,7 @@ start_webui() {
     echo "[$(date)] Starting hermes-webui..." >> /root/hermes_logs/autostart.log
     cd /mnt/c/Users/$env:USERNAME/.hermes-for-win/hermes-webui-$webuiVersion
     export HERMES_WEBUI_AGENT_DIR=/root/.hermes/hermes-agent
-    export HERMES_WEBUI_PORT=8788
+    export HERMES_WEBUI_PORT=8787
     if [ ! -d "venv" ]; then
         python3 -m venv venv
         source venv/bin/activate
@@ -140,7 +140,7 @@ if ! check_webui; then
     start_webui
 fi
 
-echo "Done! WebUI: http://localhost:8788"
+echo "Done! WebUI: http://localhost:8787"
 "@
 
 $bashScript | Out-File -FilePath "$InstallDir\hermes_autostart.sh" -Encoding utf8
@@ -179,7 +179,7 @@ Write-Host "  Installation Complete!" -ForegroundColor Green
 Write-Host "========================================" -ForegroundColor Green
 Write-Host ""
 Write-Host "Access hermes-webui at:" -ForegroundColor Cyan
-Write-Host "  http://localhost:8788" -ForegroundColor White
+Write-Host "  http://localhost:8787" -ForegroundColor White
 Write-Host ""
 Write-Host "What's been set up:" -ForegroundColor Yellow
 Write-Host "  - hermes Agent (WSL Ubuntu)" -ForegroundColor Gray
